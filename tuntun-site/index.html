@@ -1,0 +1,918 @@
+
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <title>튼튼 정형외과 | 강남 테헤란로 | 척추·관절 비수술 치료</title>
+  <meta name="description" content="튼튼 정형외과(강남 테헤란로). 40~60대 만성 통증·재활치료 중심. 척추·관절 비수술 치료, 도수치료·운동재활·체외충격파·주사치료. 02-334-4568" />
+  <meta name="keywords" content="강남 정형외과, 테헤란로 정형외과, 만성통증, 재활치료, 허리디스크, 목디스크, 오십견, 무릎통증, 도수치료, 운동재활, 체외충격파" />
+  <link rel="canonical" href="https://YOUR_DOMAIN_HERE/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="튼튼 정형외과 | 만성 통증·재활 특화" />
+  <meta property="og:description" content="강남 테헤란로. 40~60대 만성 통증·재활치료 중심. 도수치료·운동재활·체외충격파·주사치료. 02-334-4568" />
+  <meta property="og:url" content="https://YOUR_DOMAIN_HERE/" />
+  <meta property="og:image" content="https://YOUR_DOMAIN_HERE/og-image.jpg" />
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"MedicalClinic",
+    "name":"튼튼 정형외과",
+    "telephone":"+82-2-334-4568",
+    "address":{
+      "@type":"PostalAddress",
+      "addressCountry":"KR",
+      "addressRegion":"서울특별시",
+      "addressLocality":"강남구",
+      "streetAddress":"테헤란로 ~~"
+    },
+    "medicalSpecialty":["Orthopedic"],
+    "areaServed":"서울 강남",
+    "url":"https://YOUR_DOMAIN_HERE/"
+  }
+  </script>
+
+  <style>
+    :root{
+      --navy-900:#122D5C;
+      --navy-800:#10346B;
+      --blue-600:#1E5AA8;
+      --yellow-500:#EBB413;
+
+      --ink-900:#0E1524;
+      --ink-700:#334155;
+      --ink-500:#64748B;
+      --line-200:#E5E7EB;
+      --bg-50:#F7F9FC;
+      --white:#FFFFFF;
+      --black:#0A0A0A;
+
+      --font: system-ui, -apple-system, "Noto Sans KR", Segoe UI, Roboto, Arial, sans-serif;
+
+      --container:1120px;
+      --gutter:24px;
+
+      --r-xl:28px;
+      --r-lg:22px;
+      --r-md:16px;
+
+      --shadow:0 18px 50px rgba(15,23,42,.12);
+      --shadow-soft:0 10px 30px rgba(15,23,42,.10);
+
+      --s1:6px; --s2:10px; --s3:14px; --s4:18px; --s5:24px;
+      --s6:32px; --s7:48px; --s8:72px; --s9:96px;
+
+      --h1: clamp(30px, 3.1vw, 54px);
+      --h2: clamp(22px, 2.2vw, 40px);
+      --h3: clamp(18px, 1.5vw, 24px);
+      --p: 16px;
+      --sm: 14px;
+    }
+
+    *{ box-sizing:border-box; }
+    body{ margin:0; font-family:var(--font); color:var(--ink-900); background:var(--white); line-height:1.55; }
+    a{ color:inherit; text-decoration:none; }
+    img{ max-width:100%; display:block; }
+
+    .container{ width:min(var(--container), calc(100% - var(--gutter)*2)); margin:0 auto; }
+    .section{ padding: var(--s9) 0; }
+    @media (max-width: 600px){ .section{ padding: var(--s8) 0; } }
+
+    .muted{ color:var(--ink-500); font-size:var(--sm); }
+    .h1{ font-size:var(--h1); line-height:1.1; letter-spacing:-.02em; margin: var(--s5) 0 var(--s4); }
+    .h2{ font-size:var(--h2); line-height:1.15; letter-spacing:-.02em; margin:0 0 var(--s4); }
+    .h3{ font-size:var(--h3); line-height:1.2; letter-spacing:-.01em; margin:0 0 var(--s2); }
+    .p{ font-size:var(--p); color:var(--ink-700); margin:0; }
+
+    .card{
+      background:var(--white);
+      border:1px solid var(--line-200);
+      border-radius: var(--r-xl);
+      overflow:hidden;
+    }
+    .pad{ padding: var(--s6); }
+    .shadow{ box-shadow: var(--shadow); }
+    .shadow-soft{ box-shadow: var(--shadow-soft); }
+
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      gap:10px; padding:12px 16px;
+      border-radius:999px; border:1px solid transparent;
+      cursor:pointer; font-weight:900;
+      transition:.18s ease; user-select:none; white-space:nowrap;
+    }
+    .btn-primary{ background:var(--blue-600); color:var(--white); box-shadow: var(--shadow-soft); }
+    .btn-primary:hover{ transform: translateY(-1px); filter: brightness(.98); }
+    .btn-ghost{ background:transparent; border-color:var(--line-200); color:var(--ink-900); }
+    .btn-ghost:hover{ background: var(--bg-50); }
+    .btn-yellow{ background:var(--yellow-500); color:#2A1E00; }
+
+    .topbar{
+      position: sticky; top:0; z-index:50;
+      background: rgba(255,255,255,.82);
+      backdrop-filter: blur(10px);
+      border-bottom:1px solid var(--line-200);
+    }
+    .nav{ display:flex; align-items:center; justify-content:space-between; padding:14px 0; gap: var(--s5); }
+    .brand{ display:flex; align-items:center; gap: 10px; font-weight: 1000; letter-spacing:-.02em; }
+    .mark{
+      width:36px; height:36px; border-radius:12px;
+      background: linear-gradient(135deg, var(--blue-600), var(--navy-900));
+      box-shadow: var(--shadow-soft);
+      flex:0 0 auto;
+    }
+    .menu{ display:flex; gap: 18px; color:var(--ink-700); font-weight:900; font-size:14px; }
+    .menu a{ padding:8px 10px; border-radius:999px; }
+    .menu a:hover{ background: var(--bg-50); }
+    @media (max-width: 980px){ .menu{ display:none; } }
+
+    .quick{
+      position: fixed; right: 18px; top: 50%;
+      transform: translateY(-50%); z-index: 60;
+      display:flex; flex-direction: column; gap: 10px;
+    }
+    .quick a{
+      width: 52px; height: 52px;
+      border-radius: 18px;
+      border:1px solid var(--line-200);
+      background: rgba(255,255,255,.88);
+      backdrop-filter: blur(10px);
+      box-shadow: var(--shadow-soft);
+      display:flex; flex-direction:column; align-items:center; justify-content:center;
+      font-weight: 1000; color: var(--navy-900);
+      font-size: 12px; line-height:1.05;
+      gap: 3px;
+    }
+    .quick a b{ font-size: 14px; }
+    .quick a.yellow{ background: var(--yellow-500); border-color: rgba(0,0,0,.06); color:#2A1E00; }
+    @media (max-width: 560px){
+      .quick{ right: 10px; }
+      .quick a{ width: 46px; height: 46px; border-radius: 16px; }
+      .quick a span{ display:none; }
+    }
+
+    .hero{
+      padding: var(--s8) 0 var(--s9);
+      background:
+        radial-gradient(1200px 420px at 20% 0%, rgba(30,90,168,.12), transparent),
+        radial-gradient(900px 320px at 80% 10%, rgba(235,180,19,.18), transparent),
+        linear-gradient(#fff,#fff);
+    }
+    .hero-visual{
+      border-radius: var(--r-xl);
+      overflow:hidden;
+      border: 1px solid var(--line-200);
+      box-shadow: var(--shadow);
+      min-height: 440px;
+      background:
+        linear-gradient(0deg, rgba(10,10,10,.42), rgba(10,10,10,.12)),
+        url("https://images.unsplash.com/photo-1580281657527-47f249e8f0b4?auto=format&fit=crop&w=1800&q=80");
+      background-size: cover;
+      background-position: center;
+      position:relative;
+    }
+    .kicker{
+      display:inline-flex; align-items:center; gap:10px;
+      padding: 8px 12px; border-radius: 999px;
+      border:1px solid rgba(255,255,255,.22);
+      background: rgba(255,255,255,.12);
+      color: rgba(255,255,255,.92);
+      backdrop-filter: blur(8px);
+      font-size: var(--sm); font-weight: 900;
+    }
+    .hero-copy{
+      position:absolute; left: var(--s7); bottom: var(--s7);
+      color: var(--white); max-width: 680px;
+    }
+    .hero-copy .p{ color: rgba(255,255,255,.90); }
+    @media (max-width: 560px){
+      .hero-copy{ left: var(--s5); right: var(--s5); bottom: var(--s5); }
+    }
+
+    .hero-panel{
+      margin-top: -78px;
+      display:grid; grid-template-columns: 1.25fr .75fr;
+      gap: var(--s5); align-items:stretch;
+    }
+    @media (max-width: 980px){
+      .hero-panel{ grid-template-columns: 1fr; margin-top: var(--s5); }
+    }
+
+    .searchbar{
+      display:flex; gap: 10px; align-items:center;
+      border:1px solid var(--line-200);
+      border-radius: 999px; padding: 10px 12px;
+      background: var(--white);
+    }
+    .searchbar input{ border:0; outline:0; flex:1; font-size: 15px; }
+
+    .chips{ display:flex; gap:10px; flex-wrap:wrap; margin-top: var(--s4); }
+    .chip{
+      padding:8px 12px; border-radius:999px;
+      border:1px solid var(--line-200);
+      background: var(--bg-50);
+      font-size: 13px; font-weight:1000;
+      color: var(--ink-700);
+      cursor:pointer;
+    }
+
+    .grid-4{ display:grid; grid-template-columns: repeat(4, 1fr); gap: var(--s5); }
+    .grid-2{ display:grid; grid-template-columns: 1.1fr .9fr; gap: var(--s7); }
+    @media (max-width: 980px){ .grid-2{ grid-template-columns: 1fr; } .grid-4{ grid-template-columns: repeat(2, 1fr);} }
+    @media (max-width: 560px){ .grid-4{ grid-template-columns: 1fr; } }
+
+    .icon-tile{
+      border:1px solid var(--line-200);
+      border-radius: var(--r-xl);
+      padding: var(--s5);
+      background: var(--white);
+      display:flex; gap: 14px; align-items:flex-start;
+    }
+    .icon{
+      width:44px; height:44px; border-radius: 14px;
+      background: rgba(30,90,168,.12);
+      border:1px solid rgba(30,90,168,.18);
+      flex:0 0 auto;
+    }
+
+    .dark{ background: linear-gradient(180deg, var(--navy-900), #071C3F); color: var(--white); }
+    .dark .p, .dark .muted{ color: rgba(255,255,255,.84); }
+    .dark .card{ background: rgba(255,255,255,.08); border-color: rgba(255,255,255,.14); }
+
+    .circle-wrap{ display:grid; grid-template-columns: .95fr 1.05fr; gap: var(--s7); align-items:center; }
+    @media (max-width: 980px){ .circle-wrap{ grid-template-columns: 1fr; } }
+    .circle{
+      aspect-ratio: 1/1; border-radius: 999px; border: 1px solid var(--line-200);
+      background:
+        radial-gradient(circle at 50% 50%, rgba(30,90,168,.14), transparent 55%),
+        radial-gradient(circle at 30% 30%, rgba(235,180,19,.22), transparent 40%),
+        linear-gradient(#fff,#fff);
+      box-shadow: var(--shadow-soft);
+      display:flex; align-items:center; justify-content:center;
+    }
+    .circle span{ font-weight: 1000; letter-spacing: .22em; color: rgba(15,23,42,.34); font-size: 20px; }
+    .stat{
+      display:flex; justify-content:space-between; align-items:flex-end;
+      padding: 14px 0; border-bottom:1px solid var(--line-200);
+    }
+    .stat strong{ font-size: 22px; }
+    .stat small{ color: var(--ink-500); font-weight: 900; }
+
+    .badge{
+      display:inline-flex; align-items:center; gap:8px;
+      padding: 6px 10px; border-radius: 999px;
+      background: rgba(235,180,19,.18); color:#6B4B00;
+      font-weight: 1000; font-size: 12px;
+    }
+    .badge.blue{ background: rgba(30,90,168,.16); color: var(--navy-900); }
+    .step-yellow{ border-color: rgba(235,180,19,.55); background: rgba(235,180,19,.14); }
+    .step-navy{ border-color: rgba(18,45,92,.20); background: rgba(18,45,92,.06); }
+
+    .video{ background: var(--black); color: var(--white); }
+    .video-card{
+      border-radius: var(--r-xl);
+      overflow:hidden;
+      border: 1px solid rgba(255,255,255,.12);
+      background: radial-gradient(900px 400px at 20% 20%, rgba(235,180,19,.18), transparent),
+                  linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+      box-shadow: 0 24px 70px rgba(0,0,0,.35);
+    }
+    .iframe-wrap{ position:relative; width:100%; padding-top:56.25%; }
+    .iframe-wrap iframe{ position:absolute; inset:0; width:100%; height:100%; border:0; }
+
+    footer{ border-top:1px solid var(--line-200); padding: var(--s7) 0; background: #fff; }
+    .call{
+      display:flex; gap: 12px; align-items:center;
+      padding: 14px 16px; border-radius: var(--r-xl);
+      background: var(--bg-50); border:1px solid var(--line-200);
+      font-weight: 1000;
+    }
+    .pill{ display:inline-flex; align-items:center; justify-content:center;
+      padding: 8px 12px; border-radius: 999px;
+      background: var(--yellow-500); color: #2A1E00; font-weight: 1000;
+    }
+
+    /* ====== (추가) 통증 전/후 변화 UI ====== */
+    .trend-grid{ display:grid; grid-template-columns: 1fr 1fr; gap: var(--s5); }
+    @media (max-width: 980px){ .trend-grid{ grid-template-columns: 1fr; } }
+    .bar{
+      height: 14px; border-radius: 999px;
+      background: rgba(15,23,42,.08);
+      overflow:hidden; border:1px solid rgba(15,23,42,.08);
+    }
+    .bar > i{
+      display:block; height:100%;
+      background: linear-gradient(90deg, var(--yellow-500), var(--blue-600));
+      width: 50%;
+    }
+    .mini{ font-size: 12px; color: var(--ink-500); font-weight: 900; }
+
+    /* ====== (추가) 만성 특화 비주얼 카드 ====== */
+    .chronic-hero{
+      border-radius: var(--r-xl);
+      overflow:hidden;
+      border:1px solid var(--line-200);
+      box-shadow: var(--shadow-soft);
+      background:
+        radial-gradient(900px 420px at 20% 10%, rgba(30,90,168,.18), transparent),
+        radial-gradient(720px 360px at 80% 0%, rgba(235,180,19,.20), transparent),
+        linear-gradient(#fff,#fff);
+    }
+    .img-cover{ width:100%; height: 320px; object-fit: cover; }
+    @media (max-width: 560px){ .img-cover{ height: 220px; } }
+  </style>
+</head>
+
+<body>
+  <div class="quick" aria-label="빠른 메뉴">
+    <a class="yellow" href="https://booking.naver.com/" target="_blank" rel="noopener">
+      <b>예약</b><span>네이버</span>
+    </a>
+    <a href="#location"><b>길</b><span>오시는길</span></a>
+    <a href="tel:02-334-4568"><b>전화</b><span>연결</span></a>
+    <a href="#top"><b>↑</b><span>TOP</span></a>
+  </div>
+
+  <div class="topbar" id="top">
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <div class="mark"></div>
+        <div>튼튼 정형외과</div>
+      </a>
+
+      <nav class="menu" aria-label="주요 메뉴">
+        <a href="#services">진료안내</a>
+        <a href="#chronic">만성통증·재활</a>
+        <a href="#outcomes">치료 전/후</a>
+        <a href="#doctor">의료진</a>
+        <a href="#media">미디어</a>
+        <a href="#location">오시는길</a>
+      </nav>
+
+      <div style="display:flex; gap:10px; align-items:center;">
+        <a class="btn btn-ghost" href="tel:02-334-4568">02-334-4568</a>
+        <a class="btn btn-primary" href="https://booking.naver.com/" target="_blank" rel="noopener">빠른 예약</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero-visual">
+        <div class="hero-copy">
+          <div class="kicker">40~60대 만성 통증·재활치료 특화</div>
+          <h1 class="h1">오래된 통증도,<br/>회복의 방향을 찾을 수 있습니다</h1>
+          <p class="p">
+            서울 강남구 테헤란로 · 튼튼 정형외과<br/>
+            만성 허리/목/어깨/무릎 통증 · 재활치료 · 기능 회복 프로그램
+          </p>
+          <div style="margin-top:16px; display:flex; gap:10px; flex-wrap:wrap;">
+            <a class="btn btn-yellow" href="https://booking.naver.com/" target="_blank" rel="noopener">네이버 예약</a>
+            <a class="btn btn-ghost" href="#outcomes" style="background:rgba(255,255,255,.16); border-color:rgba(255,255,255,.22); color:#fff;">치료 전/후 보기</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-panel">
+        <div class="card pad shadow-soft">
+          <div class="h3">증상으로 빠르게 찾기</div>
+          <p class="muted">만성 통증은 “원인 + 생활패턴 + 기능”을 함께 봅니다.</p>
+
+          <div class="searchbar" style="margin-top:14px;">
+            <input id="symptomInput" placeholder="예) 앉으면 허리통증 / 밤에 어깨통증 / 계단 무릎통증…" />
+            <button class="btn btn-primary" type="button" onclick="alert('템플릿입니다. 실제 검색/분류 기능은 원하시면 연결해드릴 수 있어요.')">검색</button>
+          </div>
+
+          <div class="chips">
+            <span class="chip" onclick="location.href='#clinic-spine'">만성 허리</span>
+            <span class="chip" onclick="location.href='#clinic-neck'">목·팔저림</span>
+            <span class="chip" onclick="location.href='#clinic-shoulder'">어깨(오십견)</span>
+            <span class="chip" onclick="location.href='#clinic-knee'">무릎(퇴행/연골)</span>
+            <span class="chip" onclick="location.href='#chronic'">만성 재활 프로그램</span>
+          </div>
+        </div>
+
+        <div class="card pad shadow-soft">
+          <div class="badge">당일 진료/상담</div>
+          <div class="h3" style="margin-top:10px;">진료시간</div>
+          <p class="p">
+            평일 09:00–19:00<br/>
+            토요일 09:00–14:00<br/>
+            <span class="muted">점심 13:00–14:00 (토요일 제외)</span>
+          </p>
+          <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap;">
+            <span class="pill">02-334-4568</span>
+            <a class="btn btn-ghost" href="#location">오시는길</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SERVICES -->
+  <section id="services" class="section" data-figma="frame" data-figma-name="진료안내">
+    <div class="container">
+      <div style="text-align:center; margin-bottom: var(--s7);">
+        <h2 class="h2">만성 통증은 “잠깐 좋아짐”보다<br/>“지속 가능한 회복”이 중요합니다</h2>
+        <p class="muted">통증 감소 → 기능 회복 → 재발 방지(생활 패턴까지)</p>
+      </div>
+
+      <div class="grid-4">
+        <div class="icon-tile">
+          <div class="icon"></div>
+          <div>
+            <div class="h3">정밀 평가</div>
+            <p class="muted">문진·기능검사·신경학적 체크</p>
+          </div>
+        </div>
+        <div class="icon-tile">
+          <div class="icon"></div>
+          <div>
+            <div class="h3">통증 조절</div>
+            <p class="muted">주사/물리/충격파(필요 시)</p>
+          </div>
+        </div>
+        <div class="icon-tile">
+          <div class="icon"></div>
+          <div>
+            <div class="h3">도수치료</div>
+            <p class="muted">상태·위험도 기반 안전 적용</p>
+          </div>
+        </div>
+        <div class="icon-tile">
+          <div class="icon"></div>
+          <div>
+            <div class="h3">운동재활</div>
+            <p class="muted">코어·자세·기능 패턴 재교육</p>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top: var(--s8);">
+        <div style="display:flex; justify-content:space-between; align-items:flex-end; gap: var(--s5); flex-wrap:wrap;">
+          <div>
+            <h2 class="h2" style="margin-bottom:10px;">진료과목</h2>
+            <p class="muted">특히 40~60대의 반복 통증(앉는 생활/운동부족/퇴행성) 케어에 맞춘 구성</p>
+          </div>
+          <a class="btn btn-ghost" href="https://booking.naver.com/" target="_blank" rel="noopener">예약하기</a>
+        </div>
+
+        <div class="grid-4" style="margin-top: var(--s5);">
+          <div id="clinic-spine" class="card pad">
+            <div class="h3">척추·만성 요통 클리닉</div>
+            <p class="muted">허리디스크 · 협착 · 만성 요통 · 좌골신경통</p>
+          </div>
+          <div id="clinic-neck" class="card pad">
+            <div class="h3">목·팔저림 클리닉</div>
+            <p class="muted">경추 디스크 · 거북목 · 신경근 증상</p>
+          </div>
+          <div id="clinic-shoulder" class="card pad">
+            <div class="h3">어깨(오십견) 클리닉</div>
+            <p class="muted">회전근개 통증 · 충돌증후군 · 석회화</p>
+          </div>
+          <div id="clinic-knee" class="card pad">
+            <div class="h3">무릎·고관절 클리닉</div>
+            <p class="muted">퇴행성 통증 · 보행/계단 통증 · 스포츠 손상</p>
+          </div>
+          <div class="card pad">
+            <div class="h3">체외충격파</div>
+            <p class="muted">힘줄·근막 통증 / 만성 염증·유착 케어</p>
+          </div>
+          <div class="card pad">
+            <div class="h3">주사치료</div>
+            <p class="muted">통증 조절·염증 완화(필요 시)</p>
+          </div>
+          <div class="card pad">
+            <div class="h3">도수치료</div>
+            <p class="muted">통증 범위 내 안전 적용(상태별)</p>
+          </div>
+          <div class="card pad">
+            <div class="h3">운동재활</div>
+            <p class="muted">코어·가동성·기능패턴 재학습</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- (추가) 만성통증·재활 특화 섹션 + 첨부 이미지 삽입 -->
+  <section id="chronic" class="section" style="background: var(--bg-50);" data-figma="frame" data-figma-name="만성통증·재활특화">
+    <div class="container">
+      <div class="chronic-hero">
+        <!-- ✅ 첨부 이미지: assets/pain-sacrum.png 로 저장해서 사용 -->
+        <img class="img-cover" src="./assets/pain-sacrum.png" alt="골반/천추 통증 이미지" />
+        <div class="pad">
+          <div class="badge">만성질환 특화</div>
+          <h2 class="h2" style="margin-top:12px;">40~60대 만성 통증·재활치료 중심</h2>
+          <p class="p">
+            오랜 통증은 단순 “아픈 부위”만의 문제가 아니라,<br/>
+            <b>움직임 패턴·근력 불균형·생활 습관</b>이 함께 얽혀있는 경우가 많습니다.
+          </p>
+
+          <div class="grid-4" style="margin-top: var(--s6);">
+            <div class="card pad shadow-soft">
+              <div class="h3">만성 허리/골반</div>
+              <p class="muted">앉으면 악화 · 반복 재발 · 뻣뻣함</p>
+            </div>
+            <div class="card pad shadow-soft">
+              <div class="h3">어깨·목</div>
+              <p class="muted">야간 통증 · 가동범위 제한 · 저림</p>
+            </div>
+            <div class="card pad shadow-soft">
+              <div class="h3">무릎·고관절</div>
+              <p class="muted">계단/보행 통증 · 퇴행성 변화</p>
+            </div>
+            <div class="card pad shadow-soft">
+              <div class="h3">재활 플랜</div>
+              <p class="muted">통증↓ → 기능↑ → 재발↓</p>
+            </div>
+          </div>
+
+          <p class="muted" style="margin-top:14px;">
+            * 만성질환의 호전 속도는 개인의 상태/기간/생활패턴에 따라 달라질 수 있습니다.
+          </p>
+
+          <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap;">
+            <a class="btn btn-primary" href="https://booking.naver.com/" target="_blank" rel="noopener">만성통증 상담 예약</a>
+            <a class="btn btn-ghost" href="#outcomes">치료 전/후 변화 보기</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DARK FEATURE -->
+  <section class="section dark" data-figma="frame" data-figma-name="치료원칙">
+    <div class="container grid-2">
+      <div>
+        <div class="kicker">튼튼 정형외과 치료 원칙</div>
+        <h2 class="h2" style="margin-top: var(--s4);">“원인-치료-재활”을<br/>한 흐름으로 연결합니다</h2>
+        <p class="p">
+          만성 통증은 “잠깐 좋아졌다가 다시 아픈” 흐름을 끊는 게 핵심입니다.<br/>
+          평가 → 통증 조절 → 기능 회복 → 재발 방지까지 하나의 동선으로 설계합니다.
+        </p>
+        <div style="margin-top: var(--s5); display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn btn-yellow" href="https://booking.naver.com/" target="_blank" rel="noopener">예약하기</a>
+          <a class="btn btn-ghost" href="#doctor" style="border-color:rgba(255,255,255,.22); color:#fff;">대표원장 인사</a>
+        </div>
+      </div>
+
+      <div class="grid-2" style="grid-template-columns: 1fr 1fr; gap: var(--s5);">
+        <div class="card pad">
+          <div class="h3">정밀 평가</div>
+          <p class="muted">위험 신호 체크 + 기능검사</p>
+        </div>
+        <div class="card pad">
+          <div class="h3">맞춤 계획</div>
+          <p class="muted">목표·빈도·강도 설계</p>
+        </div>
+        <div class="card pad">
+          <div class="h3">안전 우선</div>
+          <p class="muted">고위험군 프로토콜</p>
+        </div>
+        <div class="card pad">
+          <div class="h3">재발 방지</div>
+          <p class="muted">홈운동·습관 코칭</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- (추가) 치료 전/후 통증 감소 변화 섹션 -->
+  <section id="outcomes" class="section" data-figma="frame" data-figma-name="치료전후(통증감소)">
+    <div class="container">
+      <div style="text-align:center; margin-bottom: var(--s7);">
+        <h2 class="h2">치료 전·후 변화(예시)</h2>
+        <p class="muted">통증 점수(NRS) / 기능 지표 변화로 “회복 흐름”을 보여드립니다.</p>
+      </div>
+
+      <div class="trend-grid">
+        <div class="card pad shadow-soft">
+          <div class="badge">만성 요통·골반통 예시</div>
+          <div class="h3" style="margin-top:10px;">통증 점수(NRS) 감소</div>
+
+          <div style="margin-top:14px; display:grid; gap:12px;">
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center;">
+                <b>치료 전</b><span class="mini">NRS 7.5 / 10</span>
+              </div>
+              <div class="bar"><i style="width:75%"></i></div>
+            </div>
+
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center;">
+                <b>치료 후</b><span class="mini">NRS 2.8 / 10</span>
+              </div>
+              <div class="bar"><i style="width:28%"></i></div>
+            </div>
+
+            <p class="muted" style="margin:0;">
+              * 예시는 이해를 돕기 위한 표현이며, 실제 결과는 개인의 상태/기간/치료 빈도에 따라 달라질 수 있습니다.
+            </p>
+          </div>
+        </div>
+
+        <div class="card pad shadow-soft">
+          <div class="badge blue">기능 회복 예시</div>
+          <div class="h3" style="margin-top:10px;">일상 기능(걷기/계단/가동범위)</div>
+
+          <div style="margin-top:14px; display:grid; gap:14px;">
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center;">
+                <b>치료 전</b><span class="mini">기능 45점 / 100</span>
+              </div>
+              <div class="bar"><i style="width:45%"></i></div>
+            </div>
+
+            <div>
+              <div style="display:flex; justify-content:space-between; align-items:center;">
+                <b>치료 후</b><span class="mini">기능 78점 / 100</span>
+              </div>
+              <div class="bar"><i style="width:78%"></i></div>
+            </div>
+
+            <div class="card pad" style="border-radius:16px; background: var(--bg-50);">
+              <div class="h3" style="margin:0;">핵심 포인트</div>
+              <p class="muted" style="margin-top:8px;">
+                통증 감소만이 목표가 아니라, <b>움직임 패턴·근력·생활 습관</b>을 함께 조절해 “재발 가능성”을 낮춥니다.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid-4" style="margin-top: var(--s6);">
+        <div class="card pad">
+          <div class="h3">만성 허리</div>
+          <p class="muted">앉는 자세/코어 패턴 재교육</p>
+        </div>
+        <div class="card pad">
+          <div class="h3">오십견</div>
+          <p class="muted">단계별 ROM 회복 + 통증 조절</p>
+        </div>
+        <div class="card pad">
+          <div class="h3">무릎</div>
+          <p class="muted">보행/계단 기능 중심 재활</p>
+        </div>
+        <div class="card pad">
+          <div class="h3">목·어깨</div>
+          <p class="muted">거북목/견갑 패턴 교정</p>
+        </div>
+      </div>
+
+      <div style="margin-top: var(--s6); text-align:center;">
+        <a class="btn btn-primary" href="https://booking.naver.com/" target="_blank" rel="noopener">내 상태로 상담하기</a>
+        <a class="btn btn-ghost" href="tel:02-334-4568">전화 문의</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAM -->
+  <section class="section" id="program" data-figma="frame" data-figma-name="프로그램">
+    <div class="container circle-wrap">
+      <div>
+        <h2 class="h2">튼튼 프로세스</h2>
+        <p class="muted">만성 통증은 “단계”를 지켜야 재발이 줄어듭니다.</p>
+
+        <div style="margin-top: var(--s5);">
+          <div class="stat">
+            <div>
+              <div class="h3">초진 평가</div>
+              <small>문진 + 기능검사 중심</small>
+            </div>
+            <strong>STEP 1</strong>
+          </div>
+          <div class="stat">
+            <div>
+              <div class="h3">통증 조절</div>
+              <small>주사/물리/도수(상태별)</small>
+            </div>
+            <strong>STEP 2</strong>
+          </div>
+          <div class="stat" style="border-bottom:0;">
+            <div>
+              <div class="h3">재활/재발 방지</div>
+              <small>운동재활 + 생활습관</small>
+            </div>
+            <strong>STEP 3</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="circle">
+        <span>T U N T U N</span>
+      </div>
+    </div>
+
+    <div class="container" style="margin-top: var(--s8);">
+      <div style="text-align:center; margin-bottom: var(--s6);">
+        <h2 class="h2">작은 변화부터 편안함으로</h2>
+        <p class="muted">만성 통증은 “일상에 적용 가능한 변화”가 중요합니다.</p>
+      </div>
+
+      <div class="grid-4">
+        <div class="card pad step-yellow">
+          <div class="badge">STEP 01</div>
+          <div class="h3" style="margin-top:10px;">통증·기능 평가</div>
+          <p class="muted">원인 추정 + 위험 신호 체크</p>
+        </div>
+        <div class="card pad step-navy">
+          <div class="badge blue">STEP 02</div>
+          <div class="h3" style="margin-top:10px;">가동성 회복</div>
+          <p class="muted">관절·연부조직 긴장 조절</p>
+        </div>
+        <div class="card pad step-yellow">
+          <div class="badge">STEP 03</div>
+          <div class="h3" style="margin-top:10px;">기능 재교육</div>
+          <p class="muted">호흡·코어·패턴 재학습</p>
+        </div>
+        <div class="card pad step-navy">
+          <div class="badge blue">STEP 04</div>
+          <div class="h3" style="margin-top:10px;">재발 방지</div>
+          <p class="muted">홈운동·추적 관리</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO -->
+  <section class="section video" data-figma="frame" data-figma-name="영상">
+    <div class="container">
+      <div style="text-align:center; margin-bottom: var(--s6);">
+        <h2 class="h2" style="color:#fff;">병원 소개 영상</h2>
+        <p class="muted">유튜브 영상 ID만 넣으면 자동으로 표시됩니다.</p>
+      </div>
+
+      <div class="video-card">
+        <div class="iframe-wrap">
+          <iframe
+            src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+            title="튼튼 정형외과 소개 영상"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOCTOR (대표원장 인사 + 사진 강화) -->
+  <section id="doctor" class="section" style="background: var(--bg-50);" data-figma="frame" data-figma-name="의료진(인사)">
+    <div class="container grid-2">
+      <div class="card pad shadow-soft">
+        <div class="badge blue">대표원장 인사</div>
+        <h2 class="h2" style="margin-top:12px;">“만성 통증도, 회복의 길이 있습니다.”</h2>
+        <p class="p">
+          안녕하세요. 튼튼 정형외과 대표원장 <b>박준호</b>입니다.<br/><br/>
+          40~60대 환자분들의 만성 통증은 “퇴행”만으로 설명되지 않는 경우가 많습니다.
+          저희는 통증 부위만 보는 것이 아니라 <b>움직임의 원인(패턴)과 일상 습관</b>까지 함께 평가해,
+          <b>통증 감소 + 기능 회복 + 재발 방지</b>가 이어지도록 치료 동선을 설계합니다.<br/><br/>
+          “그냥 나이 탓”이라고 넘기지 마세요. 지금의 상태에 맞는 방향을 함께 찾겠습니다.
+        </p>
+        <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn btn-primary" href="https://booking.naver.com/" target="_blank" rel="noopener">진료 예약</a>
+          <a class="btn btn-ghost" href="tel:02-334-4568">전화 문의</a>
+        </div>
+        <p class="muted" style="margin-top:12px;">
+          * 실제 약력/학회/경력은 확인된 내용으로 입력 권장(의료광고 심의 이슈 방지).
+        </p>
+      </div>
+
+      <div class="card shadow-soft" style="display:grid; grid-template-columns: .95fr 1.05fr;">
+        <div style="padding: var(--s6);">
+          <div class="badge blue">대표원장</div>
+          <div class="h3" style="margin-top:10px;">박준호 대표원장</div>
+          <p class="muted">정형외과 전문의 · 만성통증·재활치료 중심</p>
+
+          <div style="margin-top:14px;" class="card pad" style="border-radius:16px;">
+            <div class="h3" style="margin:0;">진료 포커스</div>
+            <p class="muted" style="margin-top:8px;">
+              만성 허리/목/어깨/무릎 통증, 재활 프로그램, 직장인 자세·생활패턴 교정
+            </p>
+          </div>
+        </div>
+
+        <!-- ✅ 대표원장 사진 넣기: assets/doctor.jpg -->
+        <div style="background:
+          linear-gradient(180deg, rgba(18,45,92,.0), rgba(18,45,92,.10)),
+          url('./assets/doctor.jpg');
+          background-size:cover; background-position:center;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEDIA -->
+  <section id="media" class="section" data-figma="frame" data-figma-name="콘텐츠">
+    <div class="container">
+      <div style="display:flex; justify-content:space-between; align-items:flex-end; gap: var(--s5); flex-wrap:wrap;">
+        <div>
+          <h2 class="h2">의료진 콘텐츠</h2>
+          <p class="muted">만성 통증·재활 치료에 도움이 되는 정보를 쉽게 정리해드립니다.</p>
+        </div>
+        <!-- ✅ 상대경로로 변경(배포 환경 안전) -->
+        <a class="btn btn-ghost" href="./admin/" target="_blank" rel="noopener">관리자</a>
+      </div>
+
+      <div class="grid-4" style="margin-top: var(--s6);">
+        <div class="card">
+          <div style="height:150px; background:var(--navy-900);"></div>
+          <div style="padding: 16px;">
+            <div class="h3">만성 허리통증, 디스크일까?</div>
+            <p class="muted">오래된 통증 체크 포인트</p>
+          </div>
+        </div>
+        <div class="card">
+          <div style="height:150px; background:var(--blue-600);"></div>
+          <div style="padding: 16px;">
+            <div class="h3">오십견 단계별 관리</div>
+            <p class="muted">운동/치료 타이밍</p>
+          </div>
+        </div>
+        <div class="card">
+          <div style="height:150px; background:var(--yellow-500);"></div>
+          <div style="padding: 16px;">
+            <div class="h3">무릎 통증, 계단이 힘들다면</div>
+            <p class="muted">연골/근력/보행</p>
+          </div>
+        </div>
+        <div class="card">
+          <div style="height:150px; background:#111827;"></div>
+          <div style="padding: 16px;">
+            <div class="h3">체외충격파, 언제 효과적?</div>
+            <p class="muted">적응증/주의사항</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section id="location" class="section" style="background: var(--bg-50);" data-figma="frame" data-figma-name="오시는길">
+    <div class="container grid-2">
+      <div class="card pad shadow-soft">
+        <h2 class="h2" style="margin:0 0 var(--s4);">오시는 길</h2>
+        <p class="p">서울특별시 강남구 테헤란로 ~~</p>
+        <p class="muted" style="margin-top:10px;">주차/대중교통 안내 문구를 여기에 추가하세요.</p>
+
+        <div style="margin-top: var(--s5);" class="call">
+          <div class="mark" style="width:42px;height:42px;"></div>
+          <div>
+            <div style="font-size:12px;color:var(--ink-500);font-weight:1000;">대표전화</div>
+            <div style="font-size:20px;">02-334-4568</div>
+          </div>
+        </div>
+
+        <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn btn-primary" href="https://booking.naver.com/" target="_blank" rel="noopener">예약</a>
+          <a class="btn btn-ghost" href="https://pf.kakao.com/" target="_blank" rel="noopener">카카오 상담</a>
+        </div>
+      </div>
+
+      <div class="card shadow-soft" style="min-height: 360px;">
+        <div style="height:100%; min-height:360px; display:flex; align-items:center; justify-content:center; color:var(--ink-500); padding:18px; text-align:center;">
+          지도 임베드 영역<br/>
+          (카카오맵/네이버지도에서 ‘퍼가기 iframe’을 복사해 이 박스에 붙여넣기)
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container" style="display:grid; grid-template-columns: 1.4fr .6fr .6fr; gap: var(--s6);">
+      <div>
+        <div class="brand" style="margin-bottom: 10px;">
+          <div class="mark"></div>
+          <div>튼튼 정형외과</div>
+        </div>
+        <div class="muted">서울특별시 강남구 테헤란로 ~~</div>
+        <div class="muted">전화: 02-334-4568</div>
+        <div class="muted" style="margin-top: 10px;">© 2026 Tuntun Orthopedics. All rights reserved.</div>
+        <div class="muted" style="margin-top: 8px;">
+          본 사이트의 내용은 일반적인 정보 제공 목적이며, 개인의 상태에 따라 진단/치료가 달라질 수 있습니다.
+        </div>
+      </div>
+      <div>
+        <div class="h3">바로가기</div>
+        <div class="muted" style="display:grid; gap:8px; margin-top:10px;">
+          <a href="#services">진료안내</a>
+          <a href="#chronic">만성통증·재활</a>
+          <a href="#outcomes">치료 전/후</a>
+        </div>
+      </div>
+      <div>
+        <div class="h3">문의</div>
+        <div class="muted" style="display:grid; gap:8px; margin-top:10px;">
+          <a href="tel:02-334-4568">전화 연결</a>
+          <a href="https://booking.naver.com/" target="_blank" rel="noopener">네이버 예약</a>
+          <a href="./admin/" target="_blank" rel="noopener">관리자</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
